@@ -1,0 +1,27 @@
+{
+  "name": "gym-landing-page",
+  "version": "1.0.0",
+  "description": "A complete MERN stack gym landing page with Netlify deployment support",
+  "scripts": {
+    "setup": "echo 'Setting up project...' && cd frontend && npm install && cd ../backend && npm install && echo 'Setup complete!'",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\"",
+    "build": "cd frontend && npm run build",
+    "deploy-info": "echo 'To deploy to Netlify:' && echo '1. Push your code to a Git repository' && echo '2. Connect Netlify to your repository' && echo '3. Set base directory to frontend' && echo '4. Set build command to npm run build' && echo '5. Set publish directory to build'"
+  },
+  "keywords": [
+    "gym",
+    "fitness",
+    "landing-page",
+    "mern",
+    "react",
+    "node",
+    "mongodb",
+    "express",
+    "netlify"
+  ],
+  "author": "Gym Landing Page Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}
